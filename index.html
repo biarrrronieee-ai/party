@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101014" />
+    <meta
+      name="description"
+      content="Gather your favorite people for a cozy movie night in a Party Room."
+    />
+    <title>Gather — movie night, together</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Gather home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <path d="M7 9.5A3.5 3.5 0 0 1 10.5 6h15A3.5 3.5 0 0 1 29 9.5v10a3.5 3.5 0 0 1-3.5 3.5H17l-6.5 5v-5h0A3.5 3.5 0 0 1 7 19.5v-10Z" fill="currentColor" />
+              <path d="m16 11 7 3.5-7 3.5v-7Z" fill="#17171B" />
+            </svg>
+          </span>
+          <span>gather<span class="brand-period">.</span></span>
+        </a>
+
+        <div class="sidebar-label">YOUR SPACE</div>
+        <nav class="main-nav">
+          <button class="nav-link active" data-view="discover">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z" /></svg>
+            <span>Discover</span>
+          </button>
+          <button class="nav-link" data-view="your-rooms">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2" /><path d="M8 21h8m-4-4v4" /></svg>
+            <span>Your rooms</span>
+          </button>
+          <button class="nav-link" data-view="saved">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5Z" /></svg>
+            <span>Saved</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-label friends-label">YOUR PEOPLE <button class="add-friend" id="invite-friend" aria-label="Invite a friend">+</button></div>
+        <div class="friend-list friend-invite-copy">Share a room link to bring your favorite people together.</div>
+
+        <div class="sidebar-bottom">
+          <div class="profile-card">
+            <span class="avatar avatar-coral">Y</span>
+            <span class="profile-copy"><strong>You</strong><small>Good evening ✨</small></span>
+            <button class="icon-button profile-menu" aria-label="Profile settings">···</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="mobile-brand"><span class="brand-mark"><svg viewBox="0 0 36 36" fill="none"><path d="M7 9.5A3.5 3.5 0 0 1 10.5 6h15A3.5 3.5 0 0 1 29 9.5v10a3.5 3.5 0 0 1-3.5 3.5H17l-6.5 5v-5h0A3.5 3.5 0 0 1 7 19.5v-10Z" fill="currentColor" /><path d="m16 11 7 3.5-7 3.5v-7Z" fill="#17171B" /></svg></span> gather<span class="brand-period">.</span></div>
+          <div class="breadcrumb"><span>Home</span><span class="breadcrumb-slash">/</span><strong id="breadcrumb-current">Discover</strong></div>
+          <div class="topbar-actions">
+            <button class="icon-button notification-button" aria-label="Notifications">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Zm-8 12h4" /></svg><span class="notification-dot"></span>
+            </button>
+            <button class="auth-button" id="auth-open">Sign in</button>
+            <button class="avatar avatar-coral top-avatar" id="profile-open" aria-label="Your profile">Y</button>
+          </div>
+        </header>
+
+        <section class="page-content">
+          <section class="welcome-row">
+            <div>
+              <div class="eyebrow"><span class="sparkle">✦</span> YOUR LITTLE CORNER OF THE INTERNET</div>
+              <h1 id="page-title">Good evening, friend<span class="title-wave">✷</span></h1>
+              <p class="welcome-subtitle" id="page-subtitle">A good movie is even better together. Find your people.</p>
+            </div>
+            <button class="button button-primary create-button" id="create-room">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-7-7h14" /></svg>
+              Create a room
+            </button>
+          </section>
+
+          <section class="hero-card">
+            <div class="hero-copy">
+              <span class="live-pill"><span></span> THE NIGHT IS YOUNG</span>
+              <h2>Make tonight<br />a movie night.</h2>
+              <p>Pick a film, invite your favorite people, and settle in. The best seats are the ones together.</p>
+              <div class="hero-actions">
+                <button class="button button-light" id="start-party">Start a party <span aria-hidden="true">↗</span></button>
+                <button class="button button-quiet" id="how-it-works">How it works</button>
+              </div>
+              <div class="hero-social-proof"><span class="hero-proof-icon">✧</span><span>A little better with your people</span></div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="hero-glow"></div>
+              <div class="hero-moon"></div>
+              <div class="hero-film-card film-card-back"><span>tonight's<br />feature</span></div>
+              <div class="hero-film-card film-card-front">
+                <div class="film-sun"></div><div class="film-hills"></div>
+                <span class="film-caption">A little<br />escape</span>
+              </div>
+              <div class="floating-note note-top">🍿 &nbsp; who's bringing snacks?</div>
+              <div class="floating-note note-bottom"><span class="tiny-face">M</span> Maya just joined <span class="note-heart">♥</span></div>
+              <div class="hero-sparkle sparkle-one">✦</div><div class="hero-sparkle sparkle-two">✧</div>
+            </div>
+            <div class="hero-bottom-line"><span>YOUR PEOPLE. YOUR POPCORN. YOUR PICK.</span><span>01 — 03</span></div>
+          </section>
+
+          <section class="rooms-section">
+            <div class="section-heading">
+              <div><span class="section-kicker">GOOD COMPANY</span><h2>Rooms worth dropping into <span class="heading-emoji">✳</span></h2></div>
+              <button class="text-button" id="see-all">See all rooms <span>→</span></button>
+            </div>
+            <div class="room-grid" id="room-grid"></div>
+            <div class="empty-rooms" id="empty-rooms">
+              <span>✿</span>
+              <strong>Your next favorite room is waiting.</strong>
+              <p>Sign in and create a room, or share an invite link with friends.</p>
+            </div>
+          </section>
+
+          <section class="bottom-banner">
+            <div class="banner-icon">✿</div>
+            <div><strong>Better together, always.</strong><p>Good vibes only. Be kind, be yourself, bring snacks.</p></div>
+            <button id="community-guidelines">Our community promise <span>→</span></button>
+          </section>
+          <footer class="footer"><span>© 2026 Gather, for the love of together.</span><span><a href="#" data-info="Privacy">Privacy</a><a href="#" data-info="Guidelines">Guidelines</a><a href="#" data-info="Help">Need a hand?</a></span></footer>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <button class="support-launcher" id="support-open" aria-label="Open AI customer support">
+      <span aria-hidden="true">✦</span><span>Need a hand?</span>
+    </button>
+    <dialog class="app-dialog" id="room-dialog">
+      <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close dialog">×</button></form>
+      <div class="dialog-content" id="dialog-content"></div>
+    </dialog>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
